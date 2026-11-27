@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% block title %}Boshqaruv{% endblock %}{% block content %}
+<h1>Kutubxonachi paneli</h1>
+<div class="stats">
+  <div class="card stat"><b>{{ n_books }}</b>Kitoblar</div>
+  <div class="card stat"><b>{{ n_available }}</b>Mavjud nusxalar</div>
+  <div class="card stat"><b>{{ n_active }}</b>Faol ijaralar</div>
+  <div class="card stat"><b>{{ n_fines }}</b>To'lanmagan jarimalar</div>
+</div>
+<p><a class="btn" href="{% url 'loan_create' %}">+ Yangi ijara</a> <a class="btn sec" href="{% url 'book_create' %}">+ Yangi kitob</a> <a class="btn sec" href="{% url 'member_create' %}">+ Yangi kitobxon</a></p>
+<div class="card scroll"><h2>Muddati o'tgan ijaralar <span class="mut">(v_loan_status)</span></h2>
+<table><tr><th>Kitob</th><th>Nusxa</th><th>Kitobxon</th><th>Muddat</th></tr>
+{% for r in overdue %}<tr><td>{{ r.book_title }}</td><td>{{ r.inventory_number }}</td><td>{{ r.member_name }}</td><td>{{ r.due_date }}</td></tr>
+{% empty %}<tr><td colspan="4" class="mut">Muddati o'tgan ijara yo'q</td></tr>{% endfor %}</table></div>
+<div class="card scroll"><h2>Bo'sh nusxasi qolmagan kitoblar <span class="mut">(v_book_overview)</span></h2>
+<table><tr><th>Kitob</th><th>Muallif</th><th>Jami nusxa</th></tr>
+{% for r in no_copies %}<tr><td>{{ r.title }}</td><td>{{ r.author }}</td><td>{{ r.total_copies }}</td></tr>
+{% empty %}<tr><td colspan="3" class="mut">Hammasi mavjud</td></tr>{% endfor %}</table></div>
+{% endblock %}

@@ -1,0 +1,11 @@
+﻿ID,Vazifa,Ijrochi,Reja (soat),Ustuvorlik,Holat,Dalil / natija
+T01,Kitob CRUD,Talaba,3,Yuqori,Qisman tasdiqlangan,Kitob qo‘shish skrinshoti; CRUD qolgan amallari tekshiriladi
+T02,Nusxa va inventar nazorati,Talaba,2,Yuqori,Tasdiqlangan,INV-001 nusxasi va ijara ro‘yxati
+T03,Kitobxon va rollar,Talaba,2,Yuqori,Tasdiqlangan,Kitobxon yaratish va ijara yozuvi
+T04,Ijara va qaytarish,Talaba,4,Yuqori,Sinovdan o‘tgan (talaba xabari),Ijara rasmiylashtirildi skrinshoti; qaytarish/tahrir sinovi
+T05,Band nusxa cheklovi,Talaba,2,Yuqori,Tasdiqlangan,«Bu nusxa band» skrinshoti
+T06,Qidiruv va kabinet,Talaba,3,O‘rta,Sinovdan o‘tgan (talaba xabari),Qidiruv va kabinet skrinshotlari saqlanishi kerak
+T07,Responsive va validatsiya,Talaba,3,Yuqori,Sinovdan o‘tgan (talaba xabari),ISBN xabari; mobil rejim skrinshoti saqlanishi kerak
+T08,Test va QA,Talaba,4,Yuqori,Rejada,test_cases.csv; bug_report.md
+T09,Texnik hujjatlar,Talaba,3,O‘rta,Qisman bajarilgan,"SRS, WBS va RACI; qolgan hujjatlar rejada"
+T10,Yakuniy demo va himoya,Talaba,2,Yuqori,Rejada,README.md; final_report.pdf; defense.pptx

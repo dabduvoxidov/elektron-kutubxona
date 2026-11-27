@@ -1,0 +1,21 @@
+{% extends "base.html" %}{% block title %}Kitoblar{% endblock %}{% block content %}
+<h1>Kitoblar</h1>
+<form class="filters" method="get">
+  <input name="q" value="{{ request.GET.q }}" placeholder="Nomi yoki muallif">
+  <select name="holat"><option value="">Barchasi</option>
+    <option value="mavjud" {% if request.GET.holat == 'mavjud' %}selected{% endif %}>Mavjud nusxasi bor</option>
+    <option value="band" {% if request.GET.holat == 'band' %}selected{% endif %}>Hammasi band</option></select>
+  <button class="btn">Qidirish</button>
+  {% if is_lib %}<a class="btn sec" href="{% url 'book_create' %}">+ Yangi kitob</a>{% endif %}
+</form>
+<div class="card scroll"><table>
+<tr><th>Nomi</th><th>Muallif</th><th>Yil</th><th>Mavjud nusxa</th><th></th></tr>
+{% for b in object_list %}<tr><td><a href="{% url 'book_detail' b.pk %}">{{ b.title }}</a></td><td>{{ b.author }}</td><td>{{ b.year }}</td>
+<td><span class="badge {% if b.avail %}mavjud{% else %}band{% endif %}">{{ b.avail }}</span></td>
+<td>{% if is_lib %}<a class="btn sm sec" href="{% url 'book_update' b.pk %}">Tahrirlash</a> <a class="btn sm danger" href="{% url 'book_delete' b.pk %}">O'chirish</a>{% endif %}</td></tr>
+{% empty %}<tr><td colspan="5" class="mut">Kitob topilmadi</td></tr>{% endfor %}</table></div>
+{% if is_paginated %}<div class="pager">
+ {% if page_obj.has_previous %}<a href="?page={{ page_obj.previous_page_number }}&q={{ request.GET.q }}&holat={{ request.GET.holat }}">« Oldingi</a>{% endif %}
+ <span>{{ page_obj.number }} / {{ paginator.num_pages }}</span>
+ {% if page_obj.has_next %}<a href="?page={{ page_obj.next_page_number }}&q={{ request.GET.q }}&holat={{ request.GET.holat }}">Keyingi »</a>{% endif %}</div>{% endif %}
+{% endblock %}

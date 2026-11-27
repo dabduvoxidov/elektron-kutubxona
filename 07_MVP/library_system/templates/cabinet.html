@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block title %}Kabinet{% endblock %}{% block content %}
+<h1>Salom, {{ member.full_name }}</h1>
+<div class="card scroll"><h2>Mening ijaralarim</h2>
+<table><tr><th>Kitob</th><th>Nusxa</th><th>Olingan</th><th>Muddat</th><th>Holat</th></tr>
+{% for l in loans %}<tr><td>{{ l.copy.book.title }}</td><td>{{ l.copy.inventory_number }}</td><td>{{ l.borrowed_date|date:"d.m.Y" }}</td><td>{{ l.due_date|date:"d.m.Y" }}</td>
+<td><span class="badge {% if l.is_overdue %}over{% else %}{{ l.state }}{% endif %}">{{ l.state }}</span></td></tr>
+{% empty %}<tr><td colspan="5" class="mut">Hali ijara yo'q. <a href="{% url 'book_list' %}">Kitoblarni ko'ring</a></td></tr>{% endfor %}</table></div>
+<div class="card scroll"><h2>Jarimalarim</h2>
+<table><tr><th>Kitob</th><th>Kechikish</th><th>Summa</th><th>Holat</th></tr>
+{% for f in fines %}<tr><td>{{ f.loan.copy.book.title }}</td><td>{{ f.late_days }} kun</td><td>{{ f.amount|floatformat:0 }} so'm</td><td>{% if f.paid %}To'langan{% else %}To'lanmagan{% endif %}</td></tr>
+{% empty %}<tr><td colspan="4" class="mut">Jarima yo'q</td></tr>{% endfor %}</table></div>
+{% endblock %}

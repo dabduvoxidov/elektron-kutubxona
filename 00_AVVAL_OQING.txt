@@ -1,0 +1,37 @@
+ELEKTRON KUTUBXONA VA KITOB IJARASI TIZIMI — VARIANT 02
+Abduvohidov Diyorbek | AT-11-24
+
+HIMOYA TARTIBI
+00_Topshiriq.pdf — asl talablar.
+01_Modulli_tuzilma — tegishli bosqich materiallari
+02_Coupling_Cohesion — tegishli bosqich materiallari
+03_Algoritmlar — tegishli bosqich materiallari
+04_Funksional_talablar — tegishli bosqich materiallari
+05_UML — tegishli bosqich materiallari
+06_State_Activity — tegishli bosqich materiallari
+07_MVP — tegishli bosqich materiallari
+08_WBS_Kalendar — tegishli bosqich materiallari
+09_Vazifalar — tegishli bosqich materiallari
+10_Malumotlar_bazasi — tegishli bosqich materiallari
+11_Resurslar — tegishli bosqich materiallari
+12_Gantt_Xarajat — tegishli bosqich materiallari
+13_Risklar — tegishli bosqich materiallari
+14_Testing_QA — tegishli bosqich materiallari
+15_Yakuniy_hisobot_Himoya — tegishli bosqich materiallari
+
+15_Yakuniy_hisobot_Himoya/defense.pptx — taqdimot. final_report.pdf — yakuniy hisobot; oldingi hisobotlarda test natijasi kutilayotgan deb yozilgan bo‘lsa, quyidagi yangilangan dalil ustun.
+
+DAS TURNI ISHGA TUSHIRISH
+07_MVP/library_system papkasida CMD oching:
+py -m pip install -r requirements.txt
+py manage.py migrate
+py manage.py seed_data
+py manage.py runserver
+http://127.0.0.1:8000/
+Demo kutubxonachi: kutubxona / kutubxona123
+Demo kitobxon: kitobxon1 / kitobxon1123
+Diqqat: seed_data faqat yangi sinov bazasida bajariladi, eski yozuvlarni o‘chiradi. Asl shaxsiy ma’lumotlar va hisoblar saqlangan db.sqlite3 paketga kiritilmadi; migratsiya uni qayta yaratadi.
+
+YANGILANGAN NATIJA
+17 avtomatik test — 79.774 soniya, OK. Dalil: 14_Testing_QA/02_test_yakuniy_OK.png.
+11-bosqich: sintetik SQLite benchmark bajarilgan, brauzer tezligi va ijara SQL so‘rovlari to‘liq tasdiqlanmagan. 14-bosqich: avtomatik testlar o‘tdi, ayrim alohida qo‘lda sinovlar tasdiqlanmagan. GitHub havolasi kiritilmagan. 15-bosqich: jonli himoya talaba tomonidan bajariladi. Reja va xarajatlar namunaviy.

@@ -1,0 +1,3 @@
+27.11.2026 — py manage.py test -v 2
+17 ta test, 79.774 soniya, OK.
+Avtomatik testlar 17/17 muvaffaqiyatli. Avvalgi test_cases.csv qo‘lda bajariladigan sinovlar tarixidir; uning NT holatlari avtomatik ravishda PASS deb almashtirilmagan.

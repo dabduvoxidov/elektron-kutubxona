@@ -1,0 +1,10 @@
+﻿Yozuv,Usul,Oldin_ms,Keyin_ms,Tejalish_foiz,DB_oldin_bayt,DB_keyin_bayt,Izoh
+100,Pagination,0.7006,0.2906,58.52,49152,49152,Sintetik SQLite sinovi; 21 takror medianasi
+100,Ijara indeksi,0.2455,0.2211,9.94,49152,53248,Sintetik SQLite sinovi; 21 takror medianasi
+100,Ustunlarni tanlash,0.7001,0.4619,34.02,49152,53248,Sintetik SQLite sinovi; 21 takror medianasi
+1000,Pagination,5.4493,0.2922,94.64,180224,180224,Sintetik SQLite sinovi; 21 takror medianasi
+1000,Ijara indeksi,0.6907,0.4333,37.27,180224,204800,Sintetik SQLite sinovi; 21 takror medianasi
+1000,Ustunlarni tanlash,5.4302,2.9497,45.68,180224,204800,Sintetik SQLite sinovi; 21 takror medianasi
+5000,Pagination,27.4759,0.2928,98.93,696320,696320,Sintetik SQLite sinovi; 21 takror medianasi
+5000,Ijara indeksi,2.7231,1.4235,47.73,696320,790528,Sintetik SQLite sinovi; 21 takror medianasi
+5000,Ustunlarni tanlash,28.0395,14.9967,46.52,696320,790528,Sintetik SQLite sinovi; 21 takror medianasi

@@ -1,0 +1,11 @@
+﻿ID,Vazifa,Kutubxonachi,Kitobxon,Dasturchi,Tekshiruvchi
+T01,Kitob CRUD,C,I,R/A,C
+T02,Nusxa va inventar nazorati,C,I,R/A,C
+T03,Kitobxon va rollar,C,C,R/A,I
+T04,Ijara va qaytarish,C,C,R/A,C
+T05,Band nusxa cheklovi,C,I,R/A,C
+T06,Qidiruv va kabinet,C,C,R/A,I
+T07,Responsive va validatsiya,C,C,R/A,C
+T08,Test va QA,C,C,R,A
+T09,Texnik hujjatlar,C,I,R/A,C
+T10,Yakuniy demo va himoya,I,I,R,A

@@ -1,0 +1,11 @@
+﻿ID,Risk,P,I,Ball,Egasi,Trigger,Oldini olish,Zaxira rejasi
+R02,Band nusxani qayta berish,4,5,20,Dasturchi,Bir nusxaga ikki faol ijara,"Atomar tranzaksiya, DB cheklovi","Ikkinchi ijarani bekor qilish, audit"
+R01,Kitob yo‘qolishi,3,5,15,Kutubxonachi,Muddat o‘tishi,"Inventar nazorati, eslatma","Qidiruv, yo‘qolish dalolatnomasi"
+R03,DB fayli buzilishi yoki yo‘qolishi,3,5,15,Dasturchi,DB ochilmaydi,Muntazam zaxira va tiklash sinovi,Zaxiradan tiklash
+R04,Ruxsatsiz kirish,3,4,12,Dasturchi,Begona rol bilan kirish,Serverda rol nazorati,"Hisobni bloklash, audit"
+R08,Testlar yetishmasligi,3,4,12,Tekshiruvchi,Muhim holat sinovsiz,Regression test ro‘yxati,Qayta testlash
+R05,Noto‘g‘ri inventar raqami,3,3,9,Kutubxonachi,Takroriy raqam,UNIQUE va forma nazorati,Yozuvni tuzatish
+R06,Muddat kechikishi,3,3,9,Dasturchi,Reja ortda qolishi,Kunlik nazorat,Ustuvor vazifalarni qayta rejalash
+R09,Noto‘g‘ri ijara muddati,3,3,9,Kutubxonachi,Sana oldin yoki bo‘sh,Sana validatsiyasi,Muddatni tuzatish
+R10,Jarima noto‘g‘ri hisoblanishi,2,4,8,Dasturchi,Kun yoki summa mos emas,Chegaraviy testlar,"Qayta hisoblash, audit"
+R07,Mobil UI buzilishi,2,3,6,Dasturchi,Elementlar ekrandan chiqishi,375/768 px sinov,CSS tuzatish

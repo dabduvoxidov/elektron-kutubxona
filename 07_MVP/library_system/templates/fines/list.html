@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block title %}Jarimalar{% endblock %}{% block content %}
+<h1>Jarimalar</h1>
+<div class="card scroll"><table><tr><th>Kitobxon</th><th>Kitob</th><th>Kechikish</th><th>Summa</th><th>Holat</th><th></th></tr>
+{% for f in object_list %}<tr><td>{{ f.loan.member.full_name }}</td><td>{{ f.loan.copy.book.title }}</td><td>{{ f.late_days }} kun</td><td>{{ f.amount|floatformat:0 }} so'm</td>
+<td>{% if f.paid %}To'langan{% else %}To'lanmagan{% endif %}</td>
+<td><form class="inline" method="post" action="{% url 'fine_pay' f.pk %}">{% csrf_token %}<button class="btn sm sec">{% if f.paid %}Bekor qilish{% else %}To'landi{% endif %}</button></form></td></tr>
+{% empty %}<tr><td colspan="6" class="mut">Jarima yo'q</td></tr>{% endfor %}</table></div>
+{% endblock %}

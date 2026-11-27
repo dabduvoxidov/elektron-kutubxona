@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block title %}Ijaralar{% endblock %}{% block content %}
+<h1>Ijaralar <a class="btn sm" href="{% url 'loan_create' %}">+ Yangi ijara</a></h1>
+<form class="filters" method="get"><select name="holat" onchange="this.form.submit()">
+<option value="">Barchasi</option>
+<option value="faol" {% if request.GET.holat == 'faol' %}selected{% endif %}>Faol</option>
+<option value="muddati" {% if request.GET.holat == 'muddati' %}selected{% endif %}>Muddati o'tgan</option>
+<option value="qaytarilgan" {% if request.GET.holat == 'qaytarilgan' %}selected{% endif %}>Qaytarilgan</option></select></form>
+<div class="card scroll"><table><tr><th>Kitob</th><th>Nusxa</th><th>Kitobxon</th><th>Muddat</th><th>Holat</th><th></th></tr>
+{% for l in object_list %}<tr><td>{{ l.copy.book.title }}</td><td>{{ l.copy.inventory_number }}</td><td>{{ l.member.full_name }}</td><td>{{ l.due_date|date:"d.m.Y" }}</td>
+<td><span class="badge {% if l.is_overdue %}over{% else %}{{ l.state }}{% endif %}">{{ l.state }}</span></td>
+<td>{% if l.is_active %}<form class="inline" method="post" action="{% url 'loan_return' l.pk %}">{% csrf_token %}<button class="btn sm">Qaytarish</button></form>{% endif %}
+<a class="btn sm sec" href="{% url 'loan_update' l.pk %}">Tahrirlash</a> <a class="btn sm danger" href="{% url 'loan_delete' l.pk %}">O'chirish</a></td></tr>
+{% empty %}<tr><td colspan="6" class="mut">Ijara yo'q</td></tr>{% endfor %}</table></div>
+{% if is_paginated %}<div class="pager">{% if page_obj.has_previous %}<a href="?page={{ page_obj.previous_page_number }}&holat={{ request.GET.holat }}">« Oldingi</a>{% endif %}<span>{{ page_obj.number }} / {{ paginator.num_pages }}</span>{% if page_obj.has_next %}<a href="?page={{ page_obj.next_page_number }}&holat={{ request.GET.holat }}">Keyingi »</a>{% endif %}</div>{% endif %}
+{% endblock %}

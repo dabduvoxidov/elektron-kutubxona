@@ -1,0 +1,32 @@
+:root{--bg:#f5f6fa;--card:#fff;--tx:#1d2433;--mut:#6b7385;--pri:#2f5496;--ok:#1e8e55;--err:#c0392b;--warn:#b7791f;--bd:#dfe3ec}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5}
+nav{background:var(--pri);padding:.6rem 1rem;display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center}
+nav a,nav button{color:#fff;text-decoration:none;background:none;border:0;font:inherit;cursor:pointer}
+nav .brand{font-weight:700;margin-right:auto}
+main{max-width:1000px;margin:1rem auto;padding:0 1rem}
+h1{font-size:1.5rem;margin:.5rem 0 1rem}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:1rem;margin-bottom:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin-bottom:1rem}
+.stat b{display:block;font-size:1.8rem;color:var(--pri)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:.5rem;border-bottom:1px solid var(--bd);vertical-align:top}
+.scroll{overflow-x:auto}
+.btn{display:inline-block;padding:.4rem .8rem;border-radius:6px;border:1px solid var(--pri);background:var(--pri);color:#fff;text-decoration:none;font:inherit;cursor:pointer}
+.btn.sec{background:#fff;color:var(--pri)}
+.btn.danger{background:var(--err);border-color:var(--err)}
+.btn.sm{padding:.15rem .5rem;font-size:.85rem}
+input,select{font:inherit;padding:.4rem;border:1px solid var(--bd);border-radius:6px;max-width:100%}
+.field{margin-bottom:.8rem}.field label{display:block;font-weight:600;margin-bottom:.2rem}
+.err,.errorlist{color:var(--err);font-size:.9rem;margin:.2rem 0;padding:0;list-style:none}
+.msg{padding:.6rem 1rem;border-radius:6px;margin-bottom:.6rem}
+.msg.success{background:#e3f6ec;color:var(--ok)}.msg.error{background:#fdeaea;color:var(--err)}
+.badge{padding:.1rem .5rem;border-radius:99px;font-size:.8rem;background:#e8ecf5}
+.badge.mavjud,.badge.qaytarildi{background:#e3f6ec;color:var(--ok)}
+.badge.berildi,.badge.band{background:#fff3da;color:var(--warn)}
+.badge.over{background:#fdeaea;color:var(--err)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.pager{display:flex;gap:1rem;justify-content:center;margin:1rem 0}
+form.inline{display:inline}
+.mut{color:var(--mut)}
+@media(max-width:600px){h1{font-size:1.25rem}th,td{padding:.35rem;font-size:.9rem}}

@@ -1,0 +1,16 @@
+﻿Bosqich;Vazifa;Reja boshlanishi;Reja tugashi;Kun;Oldingi bosqichlar;Artefakt;Qabul mezoni;Milestone;Holat
+1;Modulli tuzilma;2026-11-20;2026-11-20;1;;"modules.png; modul_masuliyati.md";5 modul, mas’uliyatlar va 6 bog‘lanish;;Bajarilgan deb xabar berilgan
+2;Coupling va Cohesion;2026-11-21;2026-11-21;1;1;"refactoring.md; before.png; after.png";3 asoslangan refaktoring;;Bajarilgan deb xabar berilgan
+3;Algoritmlar;2026-11-22;2026-11-22;1;1,2;"pseudocode.md; flowchart_1–3.png";3 algoritm, har biriga 2 test va Big-O;;Bajarilgan deb xabar berilgan
+4;Tizim va funksional talablar;2026-11-23;2026-11-23;1;1;SRS.pdf;8 FR, 5 NFR, 2 rol va ijara ssenariylari;;Bajarilgan deb xabar berilgan
+5;UML vositalari;2026-11-24;2026-11-24;1;1,4;"use_case.png; class.png; component.png";Use Case, Class, Component va FR mosligi;;Bajarilgan deb xabar berilgan
+6;State va Activity;2026-11-25;2026-11-25;1;3,5;"state.png; activity.png";Holatlar, guard, swimlane va muqobil yo‘llar;;Bajarilgan deb xabar berilgan
+7;MVP va amaliy prototip;2026-11-26;2026-11-27;2;2,3,4,5,6;library_system.zip;5 interfeys, ijara, JS validatsiya va responsive;M1 — MVP;Bajarilgan deb xabar berilgan
+8;WBS va kalendar reja;2026-11-28;2026-11-28;1;7;"wbs.pdf; calendar.csv";3 daraja, 15 bosqich, bog‘liqlik va 3 milestone;;Reja fayllari tayyor
+9;Vazifalarni taqsimlash;2026-11-29;2026-11-29;1;8;"raci.csv; tasks.csv";RACI, ijrochi, muddat, prioritet va dalil;;Rejalashtirilgan
+10;Ma’lumotlar bazasi va VIEW;2026-11-30;2026-12-01;2;7,8;"schema.sql; er.png; views.sql";5 jadval, 2 VIEW, FK, CRUD va bandlik cheklovi;M2 — DB integratsiyasi;Rejalashtirilgan
+11;Resurslardan samarali foydalanish;2026-12-02;2026-12-02;1;10;"performance.csv; optimization.md";"100/1000/5000 yozuv; 3 oldin/keyin o‘lchov";;Rejalashtirilgan
+12;Gantt, muddat va xarajat;2026-12-03;2026-12-03;1;8,9;"gantt.pdf; budget.csv";15 bosqich, xarajat, kritik yo‘l va 2 kun kechikish;;Rejalashtirilgan
+13;Risklarni boshqarish;2026-12-04;2026-12-04;1;9,10;risks.csv;10 risk, P×I, egasi, trigger, choralar;;Rejalashtirilgan
+14;Testing va QA;2026-12-05;2026-12-06;2;7,10,11,13;"test_cases.csv; bug_report.md";Kamida 15 dalillangan test, bug-report;;Rejalashtirilgan
+15;Yakuniy hisobot va himoya;2026-12-07;2026-12-07;1;12,14;"README.md; final_report.pdf; defense.pptx";5 sahifa demo, hujjatlar, migratsiya va himoya;M3 — Yakuniy himoya;Rejalashtirilgan

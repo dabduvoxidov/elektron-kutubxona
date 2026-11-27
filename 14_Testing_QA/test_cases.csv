@@ -1,0 +1,20 @@
+﻿ID,Tur,Kirish va qadam,Kutilgan natija,Holat,Amaldagi natija/dalil
+T01,Ijara +,Mavjud nusxa va kitobxon; yangi ijara saqlash,"Ijara yaratiladi, holat berildi",PASS,Ijara rasmiylashtirildi; 113622 skrinshot
+T02,Ijara +,Ikkinchi mavjud nusxani ijaraga berish,Alohida ijara yaratiladi,NT,
+T03,Ijara +,Kelajakdagi boshqa muddat bilan ijara yaratish,Tanlangan sana saqlanadi,NT,
+T04,Ijara +,Faol ijara muddatini tahrirlash,Yangi muddat saqlanadi,PASS*,Talaba umumiy tasdig‘i
+T05,Ijara +,Faol ijarani qaytarish,Qaytarilgan sana yoziladi,PASS*,Talaba umumiy tasdig‘i
+T06,Ijara −,Band INV-001 nusxasini qayta berish,Rad etiladi,PASS,Bu nusxa band; 113817 skrinshot
+T07,Ijara −,Kitobxon tanlamasdan saqlash,Majburiy maydon xatosi,NT,
+T08,Ijara −,Qaytarish muddatini bo‘sh qoldirish,Majburiy maydon xatosi,NT,
+T09,Chegaraviy,Nusxa band (rezerv) holatida ijara yaratish,Rad etiladi,NT,
+T10,Chegaraviy,Qaytarilgan nusxani yana ijaraga berish,Yangi ijara ruxsat etiladi,NT,
+T11,Chegaraviy,Ikki oynada bir mavjud nusxani tanlab ketma-ket saqlash,Faqat bir faol ijara qoladi,NT,
+T12,Rol,Kutubxonachi bilan ijara yaratish,Ruxsat beriladi,PASS,113622 skrinshot
+T13,Rol,Kitobxon bilan kutubxonachi ijara URL manziliga kirish,Ruxsat rad etiladi yoki yo‘naltiriladi,NT,
+T14,CRUD C,"Yangi kitob yaratish, ro‘yxatda topish",Kitob saqlanadi,PASS,Talaba kitob qo‘shilganini tasdiqlagan
+T15,CRUD R,Kitob nomi bo‘yicha qidirish,Mos kitob ko‘rinadi,PASS*,Talaba umumiy tasdig‘i
+T16,CRUD U,"Sinov kitobi muallifini tahrirlash, qayta ochish",Yangilangan qiymat ko‘rinadi,NT,
+T17,CRUD D,Bog‘lanmagan sinov kitobini o‘chirish,Ro‘yxatda qolmaydi,NT,
+T18,Validatsiya,ISBN talabiga mos kelmagan qiymat bilan saqlash,Xatolik ko‘rsatiladi,PASS,113038 skrinshot; aniq regex tekshirilmagan
+T19,UI,5 asosiy sahifani telefon rejimida ochish,Interfeys moslashadi,PASS*,Talaba tasdig‘i

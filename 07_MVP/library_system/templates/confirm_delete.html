@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<div class="card" style="max-width:560px"><h1>O'chirishni tasdiqlang</h1>
+<p>"{{ object }}" o'chiriladi. Davom etasizmi?</p>
+<form method="post">{% csrf_token %}<button class="btn danger">Ha, o'chirish</button> <a class="btn sec" href="javascript:history.back()">Yo'q</a></form></div>
+{% endblock %}

@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block title %}Kitobxonlar{% endblock %}{% block content %}
+<h1>Kitobxonlar <a class="btn sm" href="{% url 'member_create' %}">+ Yangi</a></h1>
+<div class="card scroll"><table><tr><th>F.I.Sh.</th><th>Login</th><th>Telefon</th><th>Rol</th><th>Sana</th><th></th></tr>
+{% for m in object_list %}<tr><td>{{ m.full_name }}</td><td>{{ m.user.username }}</td><td>{{ m.phone }}</td><td>{{ m.get_role_display }}</td><td>{{ m.registered|date:"d.m.Y" }}</td>
+<td><a class="btn sm sec" href="{% url 'member_update' m.pk %}">Tahrirlash</a> <a class="btn sm danger" href="{% url 'member_delete' m.pk %}">O'chirish</a></td></tr>{% endfor %}</table></div>
+{% if is_paginated %}<div class="pager">{% if page_obj.has_previous %}<a href="?page={{ page_obj.previous_page_number }}">« Oldingi</a>{% endif %}<span>{{ page_obj.number }} / {{ paginator.num_pages }}</span>{% if page_obj.has_next %}<a href="?page={{ page_obj.next_page_number }}">Keyingi »</a>{% endif %}</div>{% endif %}
+{% endblock %}
